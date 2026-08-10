@@ -1,0 +1,6 @@
+target/
+tarefas.json
+*.class
+.idea/
+*.iml
+.vscode/
